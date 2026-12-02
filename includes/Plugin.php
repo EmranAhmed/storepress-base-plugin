@@ -136,7 +136,7 @@ class Plugin {
 	 */
 	public function get_service_providers(): array {
 
-		// We can override RegisterServiceProviders::get_providers() methods.
+		// We can override ServiceProviders::get_providers() methods.
 		// to load all ServiceProvider to make Plugin.php file clean.
 
 		return array(

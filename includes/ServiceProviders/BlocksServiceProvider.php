@@ -1,22 +1,22 @@
 <?php
-	/**
-	 * Blocks Service Provider.
-	 *
-	 * @package    StorePress/Base
-	 * @since      1.0.0
-	 * @version    1.0.0
-	 */
+/**
+ * Blocks Service Provider.
+ *
+ * @package    StorePress/Base
+ * @since      1.0.0
+ * @version    1.0.0
+ */
 
-	declare( strict_types=1 );
+declare(strict_types=1);
 
-	namespace StorePress\Base\ServiceProviders;
+namespace StorePress\Base\ServiceProviders;
 
-	defined( 'ABSPATH' ) || die( 'Keep Silent' );
+defined( 'ABSPATH' ) || die( 'Keep Silent' );
 
-	use StorePress\AdminUtils\Abstracts\AbstractServiceProvider;
-	use StorePress\AdminUtils\Traits\SingletonTrait;
-	use StorePress\Base\Features\Blocks;
-	use StorePress\Base\Traits\PluginUtilityTrait;
+use StorePress\AdminUtils\Abstracts\AbstractServiceProvider;
+use StorePress\AdminUtils\Traits\SingletonTrait;
+use StorePress\Base\Features\Blocks;
+use StorePress\Base\Traits\PluginUtilityTrait;
 
 	/**
 	 * Binds and boots the Blocks service.
@@ -28,10 +28,6 @@ class BlocksServiceProvider extends AbstractServiceProvider {
 
 	use SingletonTrait;
 	use PluginUtilityTrait;
-
-	// =====================================================================
-	// Service Lifecycle Methods
-	// =====================================================================
 
 	/**
 	 * Binds the Blocks service into the container.
